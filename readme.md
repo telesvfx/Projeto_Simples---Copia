@@ -38,7 +38,7 @@ O dashboard inclui diversas visualizações para uma análise mais profunda:
 O projeto utiliza um tema escuro, uma abordagem moderna que, além de reduzir o cansaço visual, destaca os gráficos e os dados mais importantes, focando a atenção do usuário nos insights.
 
 #### Paleta de Cores Utilizada
-*Você pode criar uma imagem com as cores da paleta, salvá-la como `paleta-cores.png` na pasta `assets` e ela aparecerá aqui.*
+
 
 ![Paleta de Cores](assets/nuvem_paleta.png)
 
@@ -47,6 +47,8 @@ O projeto utiliza um tema escuro, uma abordagem moderna que, além de reduzir o 
 * `#59443F`
 * `#A69581`
 * `#F2E0D0`
+
+---
 
 ## 🗂️ Bases de Dados
 
